@@ -7,6 +7,17 @@
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
+## 📌 At a glance · En resumen
+
+| | |
+|---|---|
+| **Type · Tipo** | API test automation · Automatización de pruebas de API |
+| **Context · Contexto** | TripleTen QA Engineering bootcamp |
+| **Tools · Herramientas** | Python, pytest, requests |
+| **Scope · Alcance** | Kit creation endpoint: name length rules and auth · Endpoint de creación de kits: reglas de longitud del nombre y autenticación |
+| **Result · Resultado** | 11 checks in 4 test functions, all passing · 11 comprobaciones en 4 funciones de prueba, todas en verde |
+| **Skills · Habilidades** | Equivalence classes and boundaries in code, parametrized tests, reusable request layer · Clases de equivalencia y límites en código, pruebas parametrizadas, capa de peticiones reutilizable |
+
 ---
 
 ## 🇺🇸 English
