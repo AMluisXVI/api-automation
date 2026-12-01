@@ -108,6 +108,16 @@ PASSED  create_kit_name_kit_test.py::test_missing_token
 
 The tests are repeatable, run in seconds, and catch regressions the same day a deploy happens.
 
+### How to Run
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pytest -v create_kit_name_kit_test.py
+```
+
+The test server was a temporary TripleTen sandbox. To run the suite, start a new server and paste its URL into `URL_SERVICE` in `configuration.py`.
+
 ---
 
 ## 🇪🇸 Español
@@ -208,3 +218,13 @@ PASSED  create_kit_name_kit_test.py::test_missing_token
 | ✅ Smoke — flujo de auth | 1 | Token obtenido |
 
 Los tests son repetibles, se ejecutan en segundos, y atrapan regresiones el mismo día del deploy.
+
+### Cómo Ejecutarlo
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pytest -v create_kit_name_kit_test.py
+```
+
+El servidor de pruebas era un entorno temporal de TripleTen. Para ejecutar la suite, inicia un servidor nuevo y pega su URL en `URL_SERVICE` dentro de `configuration.py`.
